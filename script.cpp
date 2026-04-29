@@ -5,7 +5,6 @@
 using namespace std;
 
 string generatePassword(int length) {
-    // Character pool
     const string charset = "abcdefghijklmnopqrstuvwxyz"
                            "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
                            "0123456789"
